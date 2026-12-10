@@ -1,3 +1,3 @@
 # Zain Wilsen
 
-Static personal website. Cloudflare Pages: main branch, no framework or build command, output directory `.`. Confirm the assigned production URL before adding canonical, sitemap and URL-based structured data. Social links require owner confirmation. No dependencies.
+Dependency-free personal website. Deploy through Cloudflare Pages > Connect to Git > zainwilsen/ZainWilsen. Production branch main, framework None, build command blank, output directory ".". Confirm the assigned URL before adding canonical, og:url, sitemap.xml and absolute JSON-LD identifiers. Social links are intentionally withheld pending confirmation. Replace the placeholder with an approved photo only. After deployment add the URL-prefix property in Google Search Console, verify using its HTML file or meta tag, submit sitemap.xml after it is created, and request indexing of the homepage. No ranking guarantees.
