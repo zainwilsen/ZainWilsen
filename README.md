@@ -1,3 +1,7 @@
 # Zain Wilsen
 
-Dependency-free personal website. Deploy through Cloudflare Pages > Connect to Git > zainwilsen/ZainWilsen. Production branch main, framework None, build command blank, output directory ".". Confirm the assigned URL before adding canonical, og:url, sitemap.xml and absolute JSON-LD identifiers. Social links are intentionally withheld pending confirmation. Replace the placeholder with an approved photo only. After deployment add the URL-prefix property in Google Search Console, verify using its HTML file or meta tag, submit sitemap.xml after it is created, and request indexing of the homepage. No ranking guarantees.
+Static personal website hosted at https://zainwilsen.pages.dev/ on Cloudflare Pages. Production branch main; no build command; output directory root (.). No dependencies.
+
+Social links require owner confirmation before publication and inclusion in sameAs. Replace the neutral placeholder only with an approved photograph.
+
+Google Search Console: add the URL-prefix property https://zainwilsen.pages.dev/, verify with the supplied HTML file or meta tag, submit sitemap.xml and request indexing of the homepage. Indexing and ranking are not guaranteed.
