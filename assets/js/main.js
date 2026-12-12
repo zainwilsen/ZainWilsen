@@ -17,3 +17,8 @@ setInterval(refreshDate, 60000);
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) refreshDate();
 });
+
+const workCount = document.getElementById('work-count');
+const totalWorks = document.querySelectorAll('.work-list > .work').length;
+workCount.textContent = String(totalWorks).padStart(2, '0');
+workCount.setAttribute('aria-label', totalWorks + (totalWorks === 1 ? ' project' : ' projects'));
