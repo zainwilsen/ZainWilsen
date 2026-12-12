@@ -17,8 +17,9 @@ body {
 }
 a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
 a:focus-visible { outline: 2px solid #536B91; outline-offset: 4px; }
-.profile { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 32px 0 28px; }
-.portrait { width: 108px; height: 108px; flex: none; border-radius: 12px; background: #EAE7E0; color: var(--muted); display: grid; place-items: center; }
+.profile { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; margin: 40px 0 32px; }
+.profile h1 { order: 1; }
+.portrait { width: 116px; height: 116px; flex: none; border-radius: 50%; background: #EAE7E0; color: var(--muted); display: grid; place-items: center; overflow: hidden; }
 h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.2; letter-spacing: -.035em; font-weight: 650; margin: 0; }
 h2 { font-size: 19px; line-height: 1.4; margin: 0 0 14px; font-weight: 650; }
 p { margin: 0 0 14px; color: var(--secondary); }
@@ -49,5 +50,4 @@ dd { margin: 0; min-width: 0; text-align: right; overflow-wrap: anywhere; }
 .social-links span { font-size: 11px; color: var(--secondary); }
 #social { margin-bottom: 0; border-bottom: 0; }
 footer { border-top: 1px solid var(--divider); text-align: center; font-size: 13px; color: var(--muted); padding: 20px 0 28px; }
-@media (min-width: 600px) { .portrait { width: 128px; height: 128px; } }
 @media (max-width: 340px) { dl div { font-size: 14px; } .profile { gap: 10px; } }
